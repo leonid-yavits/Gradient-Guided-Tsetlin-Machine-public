@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.so
+*.log
+*.ckpt
+*.ckpt.tmp
+*.zip
+.DS_Store
+venv*/
+data/TreeTM_datasets/
+data/bin/
+fptm/FuzzyPatternTM/
+figures/
+results_es/
+results_tmu/
+results_rev1/
